@@ -3,24 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/39826e3b4e.js" crossorigin="anonymous"></script>
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
     <header>
         <search>
-            <img src="" alt="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
             <input type="search" name="search" class="search">
 
         </search>
         <div class="account-section">
-            <img src="" alt="alert-icon">
-            <img src="" alt="profile-picture">
+            <i class="fa-solid fa-bell"></i>
+            <img src="resources/img/leaf.jpg" alt="profile-picture" height="50px" width="50px">
             <a href="">user-name</a>
         </div>
-        <div>
-            <p>hi there,</p>
-            <p>Username (@user)</p>
+        <div class="welcome">
+            <img src="resources/img/leaf.jpg" alt="profile-picture" height="75px" width="75px">
+            <div>
+                <p>hi there,</p>
+                <p class="ping">Username (@user)</p>
+            </div>
         </div>
         <div class="side-menu">
             <button>new</button>
@@ -29,34 +36,176 @@
         </div>
     </header>
     <nav>
-        <img src="" alt="logo-icon" aria-labelledby="logo">
-        <h1>dashboard</h1>
+        <div>
+            <h1><i class="fa-solid fa-file-pen"></i> Dashboard</h1>
+        </div>
         <ul>
-            <li>Home</li>
-            <li>Profile</li>
-            <li>Messages</li>
-            <li>History</li>
-            <li>Tasks</li>
-            <li>Communities</li>
-            <li>Settings</li>
-            <li>Support</li>
-            <li>Privacy</li>
+            <li><i class="fas fa-solid fa-house"></i> Home</li>
+            <li><i class="fas fa-regular fa-address-card"></i> Profile</li>
+            <li><i class="fas fa-solid fa-message"></i> Messages</li>
+            <li><i class="fas fa-regular fa-clock"></i> History</li>
+            <li><i class="fas fa-regular fa-copy"></i>Tasks</li>
+            <li><i class="fas fa-solid fa-users"></i>Communities</li>
+            </ul>
+            <ul>
+            <li><i class="fas fa-solid fa-gear"></i>Settings</li>
+            <li><i class="fas fa-solid fa-clipboard-question"></i>Support</li>
+            <li><i class="fas fa-solid fa-shield"></i>Privacy</li>
 
         </ul>
 
     </nav>
     <main>
-        <section>
-            <h2>your projects</h2>
-        </section>
-        <section>
+        <section class="content-section">
+            <h2>your content</h2>
+            <div>
+                <div class="card">
+                    <h1 class="card-title">
+                        Super cool project
+                    </h1>
+                    <p>i'm a paragraph, watch me fdpogsjpsmoerjgfikqhsdfijqhrilfhuqsidfjucpqsdhflqhz</p>
+                    <div class="card-icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+
+
+
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h1 class="card-title">
+                        Another awsome project
+                    </h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec non vulputate arcu, sit amet porttitor augue. Donec pretium metus nec nisl ornare, quis blandit magna tristique. In malesuada hendrerit tellus sit amet vestibulum. Fusce sagittis vitae quam sed ornare.</p>
+                    <div class="card-icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+
+
+
+                    </div>
+                </div>
+                <div class="card">
+                    <h1 class="card-title">
+                        Personal project
+                    </h1>
+                    <p>Vivamus sapien tortor, rutrum vel mi id, bibendum sagittis mi. Nam gravida sagittis suscipit. Etiam placerat dui quis volutpat finibus. Duis finibus urna sed orci viverra, nec dignissim elit maximus.</p>
+                    <div class="card-icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+
+
+
+                    </div>
+                </div>
+                <div class="card">
+                    <h1 class="card-title">
+                        Targeted ad
+                    </h1>
+                    <p>would you like to buy #useless thing? call now and ger 10 #useless things for free at only 11 times the price!</p>
+                    <div class="card-icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+
+
+
+                    </div>
+                </div>
+                <div class="card">
+                    <h1 class="card-title">
+                        Targeted ad maker
+                    </h1>
+                    <p>Tired of targeted ads? make your own! create targeted add today and make money from people who click them</p>
+                    <div class="card-icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+
+
+
+                    </div>
+                </div>
+                <div class="card">
+                    <h1 class="card-title">
+                        ai slop
+                    </h1>
+                    <p>I vibe coded this project and it deleted my entire codebase  please send help</p>
+                    <div class="card-icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+
+
+
+                    </div>
+                </div>
+
+            </div>
+            
+        </section >
+        <section class= "side-content">
             <h2>announcements</h2>
+            <div class="announcements">
+                <div>
+                    <h3>attention duelists!</h3>
+                    <p>my hair has an announcement</p>
+                </div>
+                <div>
+                    <h3>i'm here to make an announcement</h3>
+                    <p>shadow the hedghog is really cool</p>                    
+
+                </div>
+                <div>
+                    <h3>i don't have an announcement</h3>
+                    <p> i just want to be included #targeted ad</p>   
+                </div>
+
+            </div>
 
         </section>
+        <section class="side-content">
             <h2>trending</h2>
+            <div class="trending">
+                <div>
+                    <img src="resources/img/leaf.jpg" alt="profile-picture" height="50px" width="50px">
+                    <div>
+                        <p class="ping">@person</p>
+                        <p>look at me i'm so popular!</p>
 
-        <section>
-
+                    </div>
+                    
+                </div>
+                <div>
+                    <img src="resources/img/leaf.jpg" alt="profile-picture" height="50px" width="50px">
+                    <div>
+                        <p class="ping">@person</p>
+                        
+                        <p>me too!</p>
+                    </div>
+                    
+                </div>
+                <div>
+                    <img src="resources/img/leaf.jpg" alt="profile-picture" height="50px" width="50px">
+                    <div>
+                        <p class="ping">@celebrity</p>
+                        <p>not me, i'm just getting canceled</p>
+                    </div>
+                    
+                </div>
+                <div>
+                    <img src="resources/img/leaf.jpg" alt="profile-picture" height="50px" width="50px">
+                    <div>
+                        <p class="ping">@bot</h3>                        
+                        <p>and i'm a targeted ad! i paid to be trending</p>
+                    </div>
+                    
+                </div>
+            </div>
         </section>
     </main>
     <footer>
